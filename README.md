@@ -4,7 +4,7 @@
 
 Olá! Eu sou a **Karolyne Nobre**, estudante de **Logística** na **Fatec São José dos Campos**.
 
-Gosto de usar dados para responder perguntas reais da logística e do transporte: tratar bases públicas, montar painéis no Power BI e organizar o trabalho do time com Scrum. Nos projetos integrados (API) atuei como **Product Owner** e como **Team Member**, sempre com clientes e parceiros reais. Foi por meio da FATEC e de um desses projetos que **consegui entrar no Observatório Nacional de Segurança Viária (ONSV)**.
+Gosto de usar dados para responder perguntas reais da logística e do transporte: tratar bases públicas, montar painéis no Power BI e organizar o trabalho do time com Scrum. Nos projetos integrados (API) atuei como **Product Owner** e como **Team Member**, sempre com clientes e parceiros reais. Foi por meio da FATEC e de um desses projetos que consegui entrar no Observatório Nacional de Segurança Viária (ONSV).
 
 Neste repositório reúno os projetos que desenvolvi no curso. Para cada um, registro o problema, o que eu fiz e **como foi a minha experiência**.
 
@@ -71,7 +71,6 @@ Foi o meu primeiro projeto integrado e logo de cara assumi o papel de Product Ow
 
 Neste projeto trabalhei com um parceiro real e com bases públicas grandes de segurança viária. O maior desafio foi entender o problema do ONSV e transformá-lo em indicadores que fizessem sentido, como taxas por habitante e por frota em vez de números absolutos. O projeto ampliou a minha visão sobre como os dados podem apoiar políticas de segurança no transporte.
 
-🏆 **Resultado:** por meio da FATEC e deste projeto, **consegui entrar no ONSV**.
 
 ---
 
